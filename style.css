@@ -1,0 +1,70 @@
+html {
+  font-size: 10px;
+  background: url("./assets/images/drum-top-view.jpg");
+  background-size: cover;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.keys {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.key {
+  width: 20vw;
+  max-width: 8rem;
+  margin: 0.5rem;
+  padding: 1rem 0.5rem;
+  border: 0.4rem solid black;
+  border-radius: 0.5rem;
+  font-size: 1.5rem;
+  transition: all 0.07s ease;
+  text-align: center;
+  color: rgb(84, 155, 236);
+  background: rgba(41, 185, 221, 0.836);
+  text-shadow: 0 0 0.5rem black;
+  user-select: none;
+}
+
+.letter {
+    display: block;
+    font-size: 4rem;
+}
+
+.sound {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #00ffd5;
+}
+
+.playing {
+  transform: scale(1.1);
+  border-color: #282cfff3;
+  box-shadow: 0 0 1rem #323479f3;
+}
+
+.playing {
+  transform: scale(1.1);
+  border-color: #282cfff3;
+  box-shadow: 0 0 1rem #323479f3;
+}
+
+@media (max-width: 480px) {
+  .key .letter {
+    font-size: 3rem;
+  }
+  .key {
+    font-size: 1.2rem;
+    padding: 0.8rem 0.4rem;
+  }
+}
